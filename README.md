@@ -14,11 +14,7 @@ An AI-powered Movie Recommendation System built using **Python, Pandas, Scikit-l
 
 ---
 
-## 📸 Application Screenshot
 
-<p align="center">
-  <img src="assets/recommend.png" width="900">
-</p>
 
 ## 🛠️ Technologies Used
 
@@ -116,7 +112,9 @@ streamlit run app/app.py
 
 ## 📸 Application Screenshot
 
-(Add a screenshot here after uploading it to the repository.)
+<p align="center">
+  <img src="assets/recommend.png" width="900">
+</p>
 
 ---
 
